@@ -5,6 +5,6 @@ To register a adventure step, run
 
 Then, to run:
 
-   gframe.run()
+    gframe.run()
 
 That’s all to it.
